@@ -1,0 +1,21 @@
+ktor:
+  deployment:
+    port: 8080
+
+  application:
+    modules:
+      - com.taskmanagement.ApplicationKt.module
+
+database:
+  url: jdbc:postgresql://localhost:5432/taskmanager
+  driver: org.postgresql.Driver
+  user: deepenchhetri
+  password: postgres
+
+jwt:
+  secret: "super-secret-key-change-this"
+  issuer: "taskmanagement"
+  audience: "taskmanagement-users"
+  realm: "taskmanagement"
+
+
